@@ -113,6 +113,7 @@ input, button{
   margin: 0 auto 5px;
   width: 90%;
   border-radius: 20px 0 20px 0;
+
 }
 .hero ul li.white{
   background:  #FFFFFF;
@@ -156,6 +157,29 @@ input, button{
 /* ==========  xl ≥ 1200px  ========== */
 @media (min-width:1200px){
 
+.hero ul li{
+  font-size: 26px;
+  width: 80%;
+}
+}
+
+/* ==========  xl ≥ 1200px  ========== */
+@media (min-width:1400px){
+
+.hero ul li{
+  font-size: 26px;
+  width: 70%;
+}
+
+
+}
+
+@media (min-width:1600px){
+
+.hero ul li{
+  font-size: 26px;
+  width: 60%;
+}
 }
 
 /* End hero Section */
@@ -245,9 +269,7 @@ line-height: 1.4;
   .results .top_sec h3{
     font-size: 10vw;
   }
-  .results .top_sec h5{
-    margin-left: 80px;
-  }
+
 }
 
 /* ==========  md ≥ 768px  ========== */
@@ -265,10 +287,10 @@ line-height: 1.4;
   padding: 30px 0;
 }
 .results .top_sec h3{
-  font-size: 50px;
+  font-size: 3VW;
 }
-.results .top_sec h5{
-  font-size: 20px;
+.results .top_sec h4{
+  font-size: 3vw;
 }
 }
 
@@ -329,7 +351,7 @@ line-height: 1.4;
 /* ==========  lg ≥ 992px  ========== */
 @media (min-width:992px){
   .flex-reverse{
-    flex-direction: row-reverse;
+    flex-direction: row;
   }
   .doctor{
     width: 50%;
@@ -338,7 +360,9 @@ line-height: 1.4;
     justify-content: space-between;
   }
   .doctor ul li{
-    font-size: 18px;
+    font-size: 1.6vw;
+    width: max-content;
+    padding-inline:10px ;
   }
 }
 
@@ -398,10 +422,10 @@ line-height: 1.4;
     padding: 10px 0;
   }
   .testimoinals .top_sec h3{
-    font-size: 30px;
+    font-size: 4vw;
   }
   .testimoinals .div_img{
-    margin-bottom: 8vw;
+    width: 100%;
   }
 
 }
